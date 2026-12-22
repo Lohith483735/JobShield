@@ -1,0 +1,65 @@
+[data-testid=stToolbarActions], [data-testid=stDecoration], .stDeployButton, #MainMenu, footer {display:none}
+header[data-testid=stHeader]{background:transparent;height:0}
+.stMainBlockContainer{max-width:1210px;padding:1.3rem 3vw 3rem}
+h1,h2,h3,.brand{letter-spacing:-.035em}
+h1{font-size:clamp(1.7rem,4vw,2.25rem)}
+h2{font-size:1.42rem}
+h3{font-size:1.13rem}
+.brand,.top,.links,.barlabel{display:flex;align-items:center;gap:10px}
+.brand{font-size:24px;font-weight:800;color:#102744}
+.brand .logo{width:36px;height:42px}
+.st-key-mobile{display:none}
+[data-testid=stMain]:has(input:focus,textarea:focus) .st-key-findings{visibility:hidden}
+@media(max-width:1000px){
+.st-key-mobile{display:block}
+[data-testid=stSidebar],[data-testid=stSidebarCollapsedControl]{display:none}
+}
+[data-testid=stSidebarHeader]{height:20px!important}
+[data-testid=stMain] h1:not(.pitch h1){font-size:clamp(1.65rem,3vw,2.1rem);padding:0 0 12px}
+.st-key-stats + div{margin-top:0}
+[class*="st-key-quick"] button{min-height:80px;background:white;border:1px solid #dae5ed;box-shadow:0 4px 12px #17395808}
+[class*="st-key-quick"] button span[data-testid=stIconMaterial]{color:#00796f;font-size:25px}
+.top,.barlabel{justify-content:space-between;flex-wrap:wrap}
+.links{gap:24px;font-weight:600;font-size:14px}
+.links a{color:#294564;text-decoration:none}
+.links a:hover{color:#00796f;text-decoration:underline}
+.stButton button,.stDownloadButton button{border-radius:10px;transition:transform .2s,box-shadow .2s}
+.stButton button:hover{transform:translateY(-2px);box-shadow:0 6px 16px #11335512}
+.st-key-hero{position:relative;overflow:hidden;background:radial-gradient(circle at 78% 45%,#125068,transparent 37%),linear-gradient(110deg,#081d39,#102f50);border-radius:24px;padding:clamp(24px,4vw,58px);box-shadow:0 12px 30px #142e4d18}
+.pitch{color:white;width:58%;position:relative;z-index:1}
+.kicker{font-size:12px;font-weight:750;color:#61e7d1;letter-spacing:.15em;text-transform:uppercase}
+.pitch h1{color:white;line-height:1.06;font-size:clamp(34px,5vw,64px);margin:18px 0;padding:0;letter-spacing:-.05em}
+.pitch span{color:#63ead4}
+.pitch p{color:#c4d7ea;font-size:clamp(16px,1.6vw,19px);max-width:490px}
+.art{position:absolute;right:1%;width:42%;top:50%;transform:translateY(-50%);pointer-events:none}
+.st-key-hero button{background:#63ead4!important;color:#072744!important;border:0;padding:14px 24px;font-weight:bold}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tile,[data-testid=stVerticalBlockBorderWrapper], [data-testid=stLayoutWrapper] > div[class*="st-key-panel"]{background:white;border:1px solid #dbe5ef;border-radius:16px;padding:20px;box-shadow:0 4px 14px #17395806}
+.tile{color:#526780;line-height:1.55}
+.tile strong{display:block;color:#102744;font-size:18px;margin:6px 0}
+.tile b{color:#00796f;letter-spacing:.08em;font-size:13px}
+[data-testid=stSidebar]{background:#102744}
+[data-testid=stSidebar] .brand,[data-testid=stSidebar] p{color:white}
+[data-testid=stSidebar] button[kind=secondary]{background:transparent;color:#d6e6fa;border-color:transparent}
+[data-testid=stSidebar] .stButton button{justify-content:flex-start}
+[data-testid=stSidebar] .stButton button:hover{background:#224264}
+[data-testid=stSidebarUserContent]{padding-top:2rem}
+[data-testid=stSidebarCollapsedControl]{background:white;z-index:999}
+.st-key-stats [data-testid=stMetric]{background:white;border-top:4px solid var(--tone,#295996);border-radius:12px;padding:14px;box-shadow:0 5px 16px #1739580a}
+.st-key-stats [data-testid=stColumn]:nth-child(2){--tone:#bd334a}
+.st-key-stats [data-testid=stColumn]:nth-child(3){--tone:#b56800}
+.st-key-stats [data-testid=stColumn]:nth-child(4){--tone:#00796f}
+.track{background:#e7eef5;height:10px;border-radius:12px;overflow:hidden;margin:7px 0 16px}
+.track i{display:block;height:100%;border-radius:12px}
+.gauge{width:148px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;margin:auto}
+.gauge b{background:white;width:122px;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;font-size:25px}
+@media(max-width:800px){
+.tiles{grid-template-columns:1fr}.links{gap:14px;flex-wrap:wrap}
+.pitch{width:100%}.art{display:none}.stMainBlockContainer{padding:1rem 16px 2rem}
+.st-key-stats [data-testid=stColumn]{min-width:46%!important;width:46%!important;flex:1 1 46%!important}
+}
+
+header[data-testid=stHeader]{pointer-events:none}
+[data-testid=stSidebarCollapsedControl] button{pointer-events:auto}
+
+@media(max-width:1000px){header[data-testid=stHeader]{display:none!important}}

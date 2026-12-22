@@ -1,0 +1,40 @@
+{
+  "version": "4.0-candidate",
+  "production": "V3 Logistic Regression",
+  "selected": "LR_1",
+  "threshold": 0.7242285429479762,
+  "slope": 7.276158130894372,
+  "intercept": -5.604985427520331,
+  "data": {
+    "raw": 17880,
+    "historical_counts": {
+      "0": 15159,
+      "1": 713
+    },
+    "historical_train": 12697,
+    "historical_test": 3175,
+    "sha256": "59253295129d8b6a27607f9904f7d4ddf4dbb0ee35e079c7eb51b58b5e62bf60",
+    "conflicting_rows": 0,
+    "empty": 0,
+    "retained": 15872,
+    "groups": 4514,
+    "near_merges": 187,
+    "historical_training_overlap": 2090,
+    "train": [
+      10195,
+      507
+    ],
+    "validation": [
+      2438,
+      97
+    ],
+    "test": [
+      2526,
+      109
+    ]
+  },
+  "files": {
+    "winner.pkl": "d1509dfe172a0ab2b55592dfeac32c5d693e30fac985f3e8fcbdc3d58a47c6ef",
+    "reference.pkl": "1598e3230a2fe10062d3f93a96874505cf69fa1f6073e946f22e844a10e7f029"
+  }
+}

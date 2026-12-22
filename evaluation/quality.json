@@ -1,0 +1,28 @@
+{
+  "raw": 17880,
+  "historical_counts": {
+    "0": 15159,
+    "1": 713
+  },
+  "historical_train": 12697,
+  "historical_test": 3175,
+  "sha256": "59253295129d8b6a27607f9904f7d4ddf4dbb0ee35e079c7eb51b58b5e62bf60",
+  "conflicting_rows": 0,
+  "empty": 0,
+  "retained": 15872,
+  "groups": 4514,
+  "near_merges": 187,
+  "historical_training_overlap": 2090,
+  "train": [
+    10195,
+    507
+  ],
+  "validation": [
+    2438,
+    97
+  ],
+  "test": [
+    2526,
+    109
+  ]
+}

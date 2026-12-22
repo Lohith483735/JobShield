@@ -1,0 +1,101 @@
+[
+  {
+    "source": "Cloudflare",
+    "url": "https://www.cloudflare.com/careers/jobs/",
+    "status": "MANUAL VERIFICATION REQUIRED",
+    "reason": "Reference domain: cloudflare.com",
+    "category": "Employer reference",
+    "limitation": "Curated on 2026-12-22. Check current contact guidance directly.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:39+00:00",
+    "retrieved": null
+  },
+  {
+    "source": "Company \u00b7 GLEIF",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Cloudflare%2C+Inc.&page%5Bsize%5D=10",
+    "status": "CORROBORATED",
+    "reason": "Company record found for the exact legal name.",
+    "category": "LEI registry",
+    "limitation": "LEI coverage is partial. Not proof of a recruiter.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:40+00:00",
+    "retrieved": "2026-12-22T05:43:40+00:00"
+  },
+  {
+    "source": "Vacancy \u00b7 Greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs",
+    "status": "MANUAL VERIFICATION REQUIRED",
+    "reason": "Possible matching vacancy. Board ID 8212060",
+    "category": "Employer ATS",
+    "limitation": "Cloudflare board only. Missing fields ignored. Verify the sender separately.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:41+00:00",
+    "retrieved": "2026-12-22T05:43:41+00:00"
+  },
+  {
+    "source": "Mail \u00b7 Google DNS",
+    "url": "https://dns.google/resolve?name=example.com&type=MX&edns_client_subnet=0.0.0.0%2F0",
+    "status": "NOT FOUND",
+    "reason": "No usable MX answer.",
+    "category": "DNS resolver",
+    "limitation": "A mail route cannot prove mailbox control.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:42+00:00",
+    "retrieved": "2026-12-22T05:43:42+00:00"
+  },
+  {
+    "source": "Domain \u00b7 Google DNS",
+    "url": "https://dns.google/resolve?name=example.com&type=A&edns_client_subnet=0.0.0.0%2F0",
+    "status": "CORROBORATED",
+    "reason": "A record returned for the approved domain.",
+    "category": "DNS resolver",
+    "limitation": "DNS resolution does not validate a website.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:42+00:00",
+    "retrieved": "2026-12-22T05:43:42+00:00"
+  },
+  {
+    "source": "Registration \u00b7 Verisign",
+    "url": "https://rdap.verisign.com/com/v1/domain/example.com",
+    "status": "CORROBORATED",
+    "reason": "Registered 1995-08-14 \u00b7 11453 days old",
+    "category": "Domain registry",
+    "limitation": "COM and NET only. Age is not proof of legitimacy.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:43+00:00",
+    "retrieved": "2026-12-22T05:43:43+00:00"
+  },
+  {
+    "source": "MCA",
+    "url": "https://www.mca.gov.in/",
+    "status": "MANUAL VERIFICATION REQUIRED",
+    "reason": "Look up Indian company master data.",
+    "category": "Government",
+    "limitation": "Manual access. Not every business is incorporated.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:43+00:00",
+    "retrieved": null
+  },
+  {
+    "source": "I4C",
+    "url": "https://cybercrime.gov.in/Webform/suspect_search_repository.aspx",
+    "status": "MANUAL VERIFICATION REQUIRED",
+    "reason": "Check suspect identifiers manually.",
+    "category": "Government",
+    "limitation": "Reports can be allegations.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:43+00:00",
+    "retrieved": null
+  },
+  {
+    "source": "Threat reputation",
+    "url": "",
+    "status": "UNAVAILABLE",
+    "reason": "No licensed reputation feed configured.",
+    "category": "Unavailable",
+    "limitation": "No conclusion about safety.",
+    "detail": "",
+    "checked": "2026-12-22T05:43:43+00:00",
+    "retrieved": null
+  }
+]

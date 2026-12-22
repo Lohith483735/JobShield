@@ -1,0 +1,17 @@
+streamlit==1.57.0
+starlette==1.0.0
+scikit-learn==1.6.1
+pandas==2.3.3
+joblib==1.6.0
+Pillow==12.3.0
+pytesseract==0.3.13
+pypdf==7.4.2
+reportlab==5.1.0
+numpy==2.4.6
+scipy==1.17.1
+threadpoolctl==3.8.0
+urllib3==2.8.1
+certifi==2026.11.20
+idna==3.22
+RapidFuzz==4.0.1
+tldextract==5.4.0

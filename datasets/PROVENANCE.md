@@ -1,0 +1,18 @@
+# Dataset provenance and quality
+
+## EMSCAD
+
+The original, user-provided dataset remains at `dataset/fake_job_postings.csv`. Verify permission separately before redistribution. It is excluded from the release. The source digest and counts are in [quality.json](../evaluation/quality.json). The script handles missing fields, normalizes Unicode, strips simple HTML, normalizes whitespace and masks common contact, numeric and credential patterns. It never mines application history. Pattern masking cannot guarantee removal of every person name or identifier.
+
+Of 17,880 rows, 15,872 distinct texts remained (15,159 genuine, 713 fraudulent). The normalizer found no conflicting or empty rows. Matching long company profiles or descriptions join groups. A four-bucket rare-token heuristic proposes near duplicates and a token-set Jaccard threshold of 0.86 confirms them. There were 187 near merges and 4,514 resulting groups. Group boundaries were asserted disjoint. Unknown company aliases, short messages and paraphrases can escape detection. Common boilerplate can also group unrelated employers. No true posting date column supports a temporal split. The external collection is separate from training.
+
+## External cases
+
+The private evaluation files `independent_test/official.json` and `independent_test/campus.json` (not distributed in this public repository) contain nine records collected on 2026-12-22. Each includes an ID, source, URL, short attributed excerpt or claim fragment, country, binary case label, reason, evidence date where known, collection date and use constraints. Posting dates remain null if only advisory dates or application windows were known. Labels were assigned by reviewing official source statements without independent human adjudication. A label applies to the referenced incident alone. No missing listing was labelled fraudulent. No synthetic tests, confidential uploads, recruiter contacts or public complaints entered the external checks.
+
+- Three genuine recruitment excerpts come from the issuing authorities, [MEA 2025](https://internship.mea.gov.in/Notice_Intern_Prog_2025_Term_II), [MEA 2026](https://internship.mea.gov.in/Notice_Intern_INTLAW_Prog_2026) and [DDA](https://www.dda.gov.in/sites/default/files/latest_jobs/notification_01_yp_communications_11.09.2026.pdf).
+- Indian authorities identified specific impersonation or appointment incidents involving [rural development](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2104089&lang=2&reg=48), [housing](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260999&lang=2&reg=3) and [postal recruitment](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2034349&lang=2&reg=48). These are fragments of documented claims, not recovered offer letters.
+- Official security offices published recruitment scam material covering [research roles](https://security.ucla.edu/news/job-scam-ucla-remote-research-associate-position), [remote internship phishing](https://security.ucla.edu/news/job-scam-remote-internships-dept-english) and [work-from-home recruitment](https://www.uhd.edu/information-security/job-scams.html). The final source has no confirmed posting date.
+- A [third-party internship scam dataset](https://huggingface.co/datasets/agnialf/Internship-Job-Scam-Dataset) was excluded under the official-source restriction. No additional corpus or user data was mixed into EMSCAD.
+
+Treat excerpts as restricted to internal evaluation pending a reuse review. The sample is small and selected by availability. Commercial reuse and open redistribution rights have not been established.
